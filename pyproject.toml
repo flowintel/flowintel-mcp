@@ -1,0 +1,16 @@
+[project]
+name = "flowintel-mcp"
+version = "0.1.0"
+description = "MCP Server for FlowIntel API"
+dependencies = [
+    "fastmcp>=0.4.1",
+    "httpx>=0.28.0",
+]
+
+[project.scripts]
+# This creates a 'flowintel-mcp' command in your terminal
+flowintel-mcp = "flowintel_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
